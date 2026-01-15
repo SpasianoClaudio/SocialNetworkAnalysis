@@ -992,7 +992,7 @@ elif section == "Simula utente":
     selected_model = st.selectbox("Scegli il modello LLM:", available_models, index=0, key="groq_model")
     temperature = st.slider("Temperature (controlla creatività):", 0.0, 1.5, 0.7, 0.05, key="groq_temp")
 
-    GROQ_API_KEY = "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"
+    GROQ_API_KEY = "USE_YOUR_KEY"
     client = Groq(api_key=GROQ_API_KEY)
 
     # ----------- Tabella finestre/post (riassuntiva) -----------
