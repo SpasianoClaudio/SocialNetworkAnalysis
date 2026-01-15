@@ -1,0 +1,16 @@
+# Escludi il CSV grande
+
+#dati_grandi.csv
+#grande_dataset.csv
+#nome_esatto_del_tuo_file.csv
+
+# Oppure tutti i CSV di una certa dimensione (se vuoi essere sicuro)
+*.csv
+
+# Escludi anche file temporari e cartelle di sistema
+.DS_Store
+Thumbs.db
+node_modules/
+__pycache__/
+*.tmp
+*.log
